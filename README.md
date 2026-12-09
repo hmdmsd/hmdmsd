@@ -2,12 +2,12 @@
 
 **AI & security engineer · Paris**
 
-I build AI products end to end, from the model integration to the infrastructure that runs them. Security engineer by day, builder of learning platforms on the side.
+I build AI products end to end, from the model integration to the infrastructure that runs them. Security engineer by day, builder the rest of the time.
 
 ### What I'm building
 
 - **[7amdi.dev](https://7amdi.dev)**: AI learning platform and content, in English and Arabic
-- **[MyPrepa](https://myprepa.tn)**: e-learning platform for engineering prep students in Tunisia (founder)
+- **[MyPrepa](https://myprepa.tn)**: e-learning platform for engineering prep students in Tunisia
 
 ### What I work with
 
