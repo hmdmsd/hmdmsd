@@ -2,7 +2,7 @@
 
 **AI & security engineer · Paris**
 
-I build AI products end to end, from the model integration to the infrastructure that runs them. By day I lead development on detection and attack emulation tooling at AXA. On the side I ship learning platforms.
+I build AI products end to end, from the model integration to the infrastructure that runs them. Security engineer by day, builder of learning platforms on the side.
 
 ### What I'm building
 
@@ -14,7 +14,7 @@ I build AI products end to end, from the model integration to the infrastructure
 - **AI:** LLM APIs, agents, AI-assisted development, AI video content
 - **Product:** TypeScript, Next.js, Node.js, Python, Django, PostgreSQL
 - **Infra:** Docker, Linux, Cloudflare, GitHub Actions
-- **Security:** Microsoft Sentinel, KQL, detection engineering
+- **Security:** detection engineering, cloud security
 
 ### Find me
 
