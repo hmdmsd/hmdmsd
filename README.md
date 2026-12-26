@@ -6,7 +6,7 @@ I build AI products end to end, from the model integration to the infrastructure
 
 ### What I'm building
 
-- **[7amdi.dev](https://7amdi.dev)**: AI learning platform and content, in English and Arabic
+- **[hamdiexplains.com](https://hamdiexplains.com)**: AI learning platform and content, in English and Arabic
 - **[MyPrepa](https://myprepa.tn)**: e-learning platform for engineering prep students in Tunisia
 
 ### What I work with
@@ -18,4 +18,4 @@ I build AI products end to end, from the model integration to the infrastructure
 
 ### Find me
 
-[7amdi.dev](https://7amdi.dev) · [Instagram](https://www.instagram.com/7amdi.dev/) · [LinkedIn](https://www.linkedin.com/in/messaoudhamdi/)
+[messaoudhamdi.com](https://messaoudhamdi.com) · [Instagram](https://www.instagram.com/hamdiexplains/) · [LinkedIn](https://www.linkedin.com/in/messaoudhamdi/)
